@@ -1,0 +1,11 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+lightgbm
+xgboost
+category-encoders
+torch
+# optuna # Uncomment if you decide to include the Optuna optimization part
+ipykernel # Needed for Jupyter notebooks
